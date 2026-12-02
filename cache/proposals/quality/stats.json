@@ -1,0 +1,8 @@
+{
+  "images": 665,
+  "total_proposals": 1653700,
+  "mean_proposals": 2486.7669172932333,
+  "wall_seconds": 255.00437984103337,
+  "workers": 8,
+  "reused_images": 0
+}

@@ -1,0 +1,7 @@
+{
+  "mode": "fast",
+  "max_dim": 500,
+  "min_size": 6,
+  "manifest_sha256": "caafc2e1f63309a7515ba1e6989106ffa0ffd8bd3d7d50c8b952c2e2ad204ddc",
+  "opencv": "5.1.0"
+}

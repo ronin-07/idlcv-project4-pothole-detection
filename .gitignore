@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Credentials
+.env
+.env.*
+
+# Original datasets
+/data/
+/datasets/
+/potholes/
+
+# Model checkpoints
+/checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Training artifacts
+/runs/
+/wandb/
+
+# Temporary files
+*.tmp
+.DS_Store

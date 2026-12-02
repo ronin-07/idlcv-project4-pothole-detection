@@ -1,0 +1,20 @@
+{
+  "train": {
+    "positive": 22406,
+    "background": 586363,
+    "ignored": 23467,
+    "background_per_positive": 26.169909845577077
+  },
+  "val": {
+    "positive": 5257,
+    "background": 146127,
+    "ignored": 6240,
+    "background_per_positive": 27.796652082937037
+  },
+  "test": {
+    "positive": 3007,
+    "background": 76683,
+    "ignored": 3446,
+    "background_per_positive": 25.501496508147657
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "train": {
+    "images": 478,
+    "boxes": 1290,
+    "empty_images": 0,
+    "mean_boxes": 2.698744769874477,
+    "median_boxes": 2.0,
+    "min_boxes": 1,
+    "max_boxes": 19,
+    "median_width": 400.0,
+    "median_height": 300.0
+  },
+  "val": {
+    "images": 120,
+    "boxes": 274,
+    "empty_images": 0,
+    "mean_boxes": 2.283333333333333,
+    "median_boxes": 2.0,
+    "min_boxes": 1,
+    "max_boxes": 9,
+    "median_width": 400.0,
+    "median_height": 300.0
+  },
+  "test": {
+    "images": 67,
+    "boxes": 175,
+    "empty_images": 0,
+    "mean_boxes": 2.611940298507463,
+    "median_boxes": 2.0,
+    "min_boxes": 1,
+    "max_boxes": 17,
+    "median_width": 400.0,
+    "median_height": 400.0
+  },
+  "all": {
+    "images": 665,
+    "boxes": 1739,
+    "empty_images": 0,
+    "mean_boxes": 2.6150375939849626,
+    "median_boxes": 2.0,
+    "min_boxes": 1,
+    "max_boxes": 19,
+    "median_width": 400.0,
+    "median_height": 300.0
+  }
+}

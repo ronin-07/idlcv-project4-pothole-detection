@@ -1,0 +1,10 @@
+/zhome/15/6/233918/code/project4/src/dataset.py:89: UserWarning: Skipping degenerate box (273.0, 164.0, 273.0, 165.0) in /dtu/datasets1/02516/potholes/annotations/potholes58.xml
+  warnings.warn(f"Skipping degenerate box {clipped_box} in {path}")
+/zhome/15/6/233918/code/project4/src/dataset.py:85: UserWarning: Clipping box (312.0, 130.0, 401.0, 148.0) to (312.0, 130.0, 400, 148.0) in /dtu/datasets1/02516/potholes/annotations/potholes214.xml
+  warnings.warn(f"Clipping box {original_box} to {clipped_box} in {path}")
+train:  478 images, 1290 boxes, 0 empty
+  val:  120 images,  274 boxes, 0 empty
+ test:   67 images,  175 boxes, 0 empty
+  all:  665 images, 1739 boxes, 0 empty
+Potholes per image: {1: 284, 2: 166, 3: 82, 4: 37, 5: 39, 6: 11, 7: 13, 8: 7, 9: 6, 10: 4, 11: 2, 12: 3, 13: 3, 14: 2, 15: 1, 16: 1, 17: 2, 18: 1, 19: 1}
+Saved cache/manifest.json and dataset figures in results/figures

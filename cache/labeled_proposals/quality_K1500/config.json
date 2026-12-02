@@ -1,0 +1,7 @@
+{
+  "mode": "quality",
+  "k": 1500,
+  "positive": 0.5,
+  "negative": 0.3,
+  "box_format": "xyxy_zero_based_half_open"
+}
